@@ -1,0 +1,24 @@
+[package]
+name = "grepple"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.79"          # std::path::absolute
+description = "Search-engine-style desktop UI for ripgrep, with a MuleSoft mode (multi-repo search, config comparison, one-click insights)"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/erwinjustvibecodedthis/grepple"   # TODO: replace
+keywords = ["ripgrep", "search", "mulesoft", "egui", "gui"]
+categories = ["development-tools", "gui"]
+
+[dependencies]
+eframe = "0.31"
+egui_extras = "0.31"
+rfd = "0.15"
+serde_json = "1"
+serde_yaml = "0.9"
+regex = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true

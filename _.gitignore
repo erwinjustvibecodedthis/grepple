@@ -1,0 +1,15 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local settings or exports that may contain company data
+settings.json
+results.*
+*.log
